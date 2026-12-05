@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Portfolio of Ochigbo Brian Sule, Business Intelligence Analyst and Power BI Developer: three Power BI reports on recruitment, AI customer support and retail, with findings and live links.">
+<meta name="description" content="Portfolio of Ochigbo Brian Sule, Business Intelligence Analyst and Power BI Developer: four Power BI reports on holiday profitability, recruitment, AI customer support and retail expansion.">
 <meta property="og:title" content="Brian Sule Portfolio">
-<meta property="og:description" content="Portfolio of Ochigbo Brian Sule, Business Intelligence Analyst and Power BI Developer: three Power BI reports on recruitment, AI customer support and retail, with findings and live links.">
+<meta property="og:description" content="Portfolio of Ochigbo Brian Sule, Business Intelligence Analyst and Power BI Developer: four Power BI reports on holiday profitability, recruitment, AI customer support and retail expansion.">
 <meta property="og:type" content="website">
 <style>[hidden]{display:none!important}img{max-width:100%}body{margin:0}</style>
 <title>Brian Sule Portfolio</title>
@@ -13,11 +13,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: a report-style portfolio. Sticky page-tab header, hero with the shared report spine, a three-card overview, then three case studies (question, pages, findings, evidence, how to explore), toolkit and contact. */
+/* Layout: a report-style portfolio. Sticky page-tab header, hero with the shared report spine, a four-card overview, then four case studies (question, pages, findings, evidence, how to explore), toolkit and contact. */
 :root{
   --bg:#F3F4F1; --surface:#FFFFFF; --surface-2:#EAECE7; --line:#D9DCD4;
   --fg:#12161C; --mute:#566170; --accent:#F2C811; --accent-ink:#7A5B00; --on-accent:#12161C;
-  --c-sun:#8B5E3C; --c-sup:#0B4FA3; --c-rec:#2459FD;
+  --c-sun:#8B5E3C; --c-sup:#0B4FA3; --c-rec:#2459FD; --c-pro:#1E7F55;
   --shadow:0 1px 2px rgba(18,22,28,.06),0 12px 32px -16px rgba(18,22,28,.22);
   --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
   --f-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
@@ -26,12 +26,12 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0E1217; --surface:#161B22; --surface-2:#1D242D; --line:#27303B;
   --fg:#E9ECEF; --mute:#9BA6B3; --accent:#F2C811; --accent-ink:#F2C811; --on-accent:#12161C;
-  --c-sun:#CE9A6C; --c-sup:#6AAEF5; --c-rec:#86A3FF;
+  --c-sun:#CE9A6C; --c-sup:#6AAEF5; --c-rec:#86A3FF; --c-pro:#5FCB98;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -18px rgba(0,0,0,.7); color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0E1217; --surface:#161B22; --surface-2:#1D242D; --line:#27303B;
   --fg:#E9ECEF; --mute:#9BA6B3; --accent:#F2C811; --accent-ink:#F2C811; --on-accent:#12161C;
-  --c-sun:#CE9A6C; --c-sup:#6AAEF5; --c-rec:#86A3FF;
+  --c-sun:#CE9A6C; --c-sup:#6AAEF5; --c-rec:#86A3FF; --c-pro:#5FCB98;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -18px rgba(0,0,0,.7); color-scheme:dark}
 
 *{box-sizing:border-box}
@@ -98,9 +98,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .sec-h p{color:var(--mute);max-width:46ch}
 
 /* overview cards */
-.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.glance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
 .g-card{--pa:var(--c-rec);display:flex;flex-direction:column;gap:10px;min-width:0;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.g-card.sup{--pa:var(--c-sup)} .g-card.sun{--pa:var(--c-sun)}
+.g-card.sup{--pa:var(--c-sup)} .g-card.sun{--pa:var(--c-sun)} .g-card.pro{--pa:var(--c-pro)}
 .g-card:hover{transform:translateY(-4px);border-color:var(--pa);box-shadow:var(--shadow)}
 .g-k{font:500 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--pa);display:flex;align-items:center;gap:8px}
 .g-k::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pa)}
@@ -111,7 +111,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* project case studies */
 .project{--pa:var(--c-rec);padding-block:clamp(44px,6vw,76px);border-top:1px solid var(--line)}
-.project.rec{--pa:var(--c-rec)} .project.sup{--pa:var(--c-sup)} .project.sun{--pa:var(--c-sun)}
+.project.pro{--pa:var(--c-pro)} .project.rec{--pa:var(--c-rec)} .project.sup{--pa:var(--c-sup)} .project.sun{--pa:var(--c-sun)}
 .project.alt{background:var(--surface-2);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px))) calc(-1*max(16px,env(safe-area-inset-right,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
 .p-top{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px}
 .eyebrow{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;align-items:center;gap:8px;letter-spacing:.02em}
@@ -186,7 +186,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .b-l small{display:block;font:400 11px var(--f-mono);color:var(--mute);margin-top:2px}
 .b-t{height:10px;border-radius:6px;background:var(--surface-2);overflow:hidden;min-width:0}
 .b-t i{display:block;height:100%;width:var(--w);border-radius:6px;background:color-mix(in srgb,var(--pa) 52%,var(--surface));transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-.bars li.first .b-t i{background:var(--pa)}
+.bars li.top .b-t i{background:var(--pa)}
 .bars b{font:500 13px var(--f-mono);text-align:right;font-variant-numeric:tabular-nums}
 .tbl{overflow-x:auto}
 .cmp{width:100%;border-collapse:collapse;font-size:14px;min-width:340px}
@@ -273,6 +273,7 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
   <a class="brand" href="#top" aria-label="Brian Sule, back to top"><i></i><span>Brian Sule</span></a>
   <nav class="nav" aria-label="Sections">
     <a href="#work" data-s="work">Work</a>
+    <a href="#profitability" data-s="profitability">Profitability</a>
     <a href="#recruitment" data-s="recruitment">Recruitment</a>
     <a href="#support" data-s="support">AI Support</a>
     <a href="#sunrise" data-s="sunrise">Sunrise</a>
@@ -286,20 +287,20 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
     <p class="kicker">Business Intelligence Analyst</p>
     <h1>Business data, turned into <em>decisions.</em></h1>
     <p class="role">Ochigbo Brian Sule · Business Intelligence Analyst and Power BI Developer</p>
-    <p class="lead">I build Power BI reports that answer the questions leaders actually ask: what is happening, where it comes from, and what to do next. Below are three reports. Each one shows the business question, how it was built, the findings and how to open the live version.</p>
+    <p class="lead">I build Power BI reports that answer the questions leaders actually ask: what is happening, where it comes from, and what to do next. Below are four reports. Each one shows the business question, how it was built, the findings and how to open the live version.</p>
     <div class="cta">
-      <a class="btn primary" href="#work">See the three reports <span aria-hidden="true">↓</span></a>
+      <a class="btn primary" href="#work">See the four reports <span aria-hidden="true">↓</span></a>
       <a class="btn" href="#contact">Get in touch</a>
     </div>
     <div class="stats">
-      <div><b data-count="3">3</b><span>end-to-end reports</span></div>
-      <div><b data-count="11">11</b><span>report pages shown</span></div>
-      <div><b data-count="3">3</b><span>business areas</span></div>
+      <div><b data-count="4">4</b><span>end-to-end reports</span></div>
+      <div><b data-count="17">17</b><span>report pages shown</span></div>
+      <div><b data-count="4">4</b><span>business areas</span></div>
     </div>
   </div>
   <aside class="spine" aria-label="How every report is built">
     <h2>The spine of every report</h2>
-    <p class="sub">Same path, three different businesses</p>
+    <p class="sub">Same path, four different businesses</p>
     <ol id="spine">
       <li class="on"><span class="n">1</span><div><b>Performance</b><span>Establish where the business stands, against last year and against target.</span></div></li>
       <li><span class="n">2</span><div><b>Drivers</b><span>Find which channels, routes, regions or segments sit behind the result.</span></div></li>
@@ -311,18 +312,128 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 
 <div id="work"></div>
 <section class="sec" style="padding-bottom:clamp(28px,4vw,44px)"><div class="wrap">
-  <div class="sec-h"><h2>Three reports, newest first</h2><p>Each one starts from a business question and ends with a recommendation. Open a case to see the pages, the findings and how to use the live report.</p></div>
+  <div class="sec-h"><h2>Four reports, newest first</h2><p>Each one starts from a business question and ends with a recommendation. Open a case to see the pages, the findings and how to use the live report.</p></div>
   <div class="glance">
+<a class="g-card pro" href="#profitability"><span class="g-k">Retail profitability</span><b class="g-t">Holiday Profitability Health and the effect of Discount, Returns and Cost</b><span class="g-q">Did the holiday season make money, or just make noise?</span><span class="g-r">Profit rose 47.23% to €82,756, but Black Friday lost €464 a day and 22 of 64 product and campaign pairs need attention.</span><span class="g-go">Read the case <span aria-hidden="true">→</span></span></a>
 <a class="g-card rec" href="#recruitment"><span class="g-k">Talent acquisition</span><b class="g-t">Recruitment Channel Performance Analytics</b><span class="g-q">Which hiring channels give the best hires for the money?</span><span class="g-r">Employee referrals lead with 98/100 and beat the average on all six KPIs.</span><span class="g-go">Read the case <span aria-hidden="true">→</span></span></a>
 <a class="g-card sup" href="#support"><span class="g-k">Customer support</span><b class="g-t">AI Customer Support Analytics</b><span class="g-q">Where does AI resolve tickets best, and when should a human step in?</span><span class="g-r">AI-only handling resolves 96.31% of account lockouts first time at €1.11 a ticket.</span><span class="g-go">Read the case <span aria-hidden="true">→</span></span></a>
 <a class="g-card sun" href="#sunrise"><span class="g-k">Retail</span><b class="g-t">Sunrise Coffee Chain Analytics</b><span class="g-q">Where should a 60-store coffee chain expand, and is loyalty worth funding?</span><span class="g-r">London tops revenue but earns the lowest margin (7.38%). Loyalty returns £17.21 per £1.</span><span class="g-go">Read the case <span aria-hidden="true">→</span></span></a>
 </div>
 </div></section>
 
-<section class="project rec" id="recruitment" aria-labelledby="recruitment-h">
+<section class="project pro" id="profitability" aria-labelledby="profitability-h">
 <div class="wrap">
 <header class="p-head"><div class="p-top">
-<p class="eyebrow"><span class="dot"></span>Project 1 <span class="sep">/</span> Talent acquisition · 4.05K hires analysed · 2024–2026</p><span class="new">Most recent</span></div>
+<p class="eyebrow"><span class="dot"></span>Project 1 <span class="sep">/</span> Retail profitability · three holiday seasons, 2023/24 to 2025/26</p><span class="new">Most recent</span></div>
+<h2 id="profitability-h">Holiday Profitability Health and the effect of Discount, Returns and Cost</h2>
+<p class="q"><span class="q-l">The business question</span>Did the holiday season actually make money, or just make noise? Where between gross sales and contribution profit does the money go, and where should management look first?</p>
+<div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiYzViYmE5MWUtMzhlYi00MDdhLWE3Y2UtM2Q5ZTJmNWQ1OTJiIiwidCI6IjgwNzU3NTM5LTEzYWEtNDc3Zi04MTQxLTMzMzUxZmNhYjJiZCJ9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
+</header>
+<div class="p-grid"><div class="p-copy">
+<h3 class="mini">About the report</h3>
+<p class="brief">A Power BI report that follows holiday trading from gross sales down to contribution profit, which is profit after product, fulfilment, payment fees, return handling and campaign spend, before overheads, interest and tax. It opens on a landing page, then moves through three questions: how healthy was profitability, what pressures sit alongside it, and where should management look first. One rule runs through every page: the patterns show where to investigate, they do not prove what caused a result.</p>
+<h3 class="mini">What each page answers</h3><ol class="steps">
+<li><b>Overview</b><span>How healthy holiday profitability was: a bridge from gross sales to contribution profit, daily profit, and breakdowns by campaign, category, customer segment and region</span></li>
+<li><b>Drivers</b><span>What pressures sit alongside profit, in three views: discounts, returns and costs, each compared across campaign types</span></li>
+<li><b>Recommendations</b><span>A product-by-campaign grid that labels every cell Protect, Review, Investigate or Low data, with the evidence behind it</span></li>
+</ol></div>
+<div class="viewer" data-viewer="profitability">
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span class="url">Holiday Profitability Health and the effect of Discount, Returns and Cost</span></div>
+<button class="shot" type="button" aria-label="Enlarge screenshot"><img src="pro-1.webp" alt="Holiday Profitability Health and the effect of Discount, Returns and Cost report page: Intro" width="1600" height="900" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">Click to enlarge</span></button></div>
+<p class="cap" aria-live="polite"><b>Intro.</b> The landing page: the headline question, a daily contribution profit line with the biggest loss marked, and the key figures for the latest season.</p>
+<div class="tabs" role="tablist" aria-label="Report pages">
+<button type="button" role="tab" aria-selected="true" data-img="pro-1.webp" data-label="Intro" data-cap="The landing page: the headline question, a daily contribution profit line with the biggest loss marked, and the key figures for the latest season." data-alt="Holiday Profitability Health and the effect of Discount, Returns and Cost report page: Intro"><img src="pro-1.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Intro</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="pro-2.webp" data-label="Overview" data-cap="Contribution profit, margin and profit per sales line, a waterfall from gross sales to profit, daily profit and breakdowns by campaign, category, segment and region." data-alt="Holiday Profitability Health and the effect of Discount, Returns and Cost report page: Overview"><img src="pro-2.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Overview</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="pro-3.webp" data-label="Drivers: Discounts" data-cap="Discount amount, rate and incidence, discounted against undiscounted campaign performance, margin by discount band and discount depth against margin by product." data-alt="Holiday Profitability Health and the effect of Discount, Returns and Cost report page: Drivers: Discounts"><img src="pro-3.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Drivers: Discounts</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="pro-5.webp" data-label="Drivers: Returns" data-cap="Return rate, refunds, recovered cost and write-offs, compared across campaign types, sales channels and customer segments, with return rate against margin by product." data-alt="Holiday Profitability Health and the effect of Discount, Returns and Cost report page: Drivers: Returns"><img src="pro-5.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Drivers: Returns</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="pro-6.webp" data-label="Drivers: Cost" data-cap="Total cost, cost rate and the five cost components by campaign type, with net COGS by channel and segment and cost against margin by product." data-alt="Holiday Profitability Health and the effect of Discount, Returns and Cost report page: Drivers: Cost"><img src="pro-6.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Drivers: Cost</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="pro-4.webp" data-label="Recommendations" data-cap="A grid of products against campaigns, each cell showing contribution profit and a status, with a portfolio summary of how many combinations need attention." data-alt="Holiday Profitability Health and the effect of Discount, Returns and Cost report page: Recommendations"><img src="pro-4.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Recommendations</span></button>
+</div></div></div>
+<div class="tiles">
+<div class="tile"><div class="num" data-to="82756" data-dec="0" data-pre="€" data-suf="">€82,756</div><div class="lab">Contribution profit, 2025/26</div><div class="note">Up 47.23% on €56,209 the season before</div></div>
+<div class="tile"><div class="num" data-to="18.96" data-dec="2" data-pre="" data-suf="%">18.96%</div><div class="lab">Contribution margin</div><div class="note">Up 5.63 points from 13.33%</div></div>
+<div class="tile"><div class="num" data-to="14.47" data-dec="2" data-pre="€" data-suf="">€14.47</div><div class="lab">Kept from every €100 of gross sales</div><div class="note">€571,740 gross sales became €82,756</div></div>
+<div class="tile"><div class="num" data-to="22" data-dec="0" data-pre="" data-suf="">22</div><div class="lab">Combinations needing attention</div><div class="note">Of 64 product and campaign pairs</div></div>
+</div>
+<div class="detail"><div class="d-left"><h3 class="mini">Key findings</h3><ul class="finds">
+<li>Holiday 2025/26 made money: contribution profit reached €82,756, up 47.23% on €56,209, and the margin rose 5.63 points to 18.96%.</li>
+<li>Of €571,740 gross sales, discounts and refunds took €135,359, product cost took €309,169 and operating and marketing took €44,449, leaving €14.47 of every €100.</li>
+<li>Campaigns did not perform alike. Christmas earned €1,195 a day and regular trading €730, while Black Friday lost €464 a day. The worst single day was a Friday in November 2025, at −€712.64.</li>
+<li>Discounting fell: the discount amount dropped 20.29% to €83,723 and the discount rate eased from 17.77% to 14.64%, yet 68.04% of sales lines (1,888 of 2,775) still carried a discount.</li>
+<li>On Black Friday and Cyber Monday, discounted lines sold far more per day (€24,280 and €15,837) but lost money after campaign spend (−€893 and −€239 a day), while undiscounted lines earned €426 and €344.</li>
+<li>Returns improved slightly: the return rate was 12.06% (416 of 3,449 units), refunds fell 19.74% to €51,636, and 84.24% of returned unit cost was recovered. New Year had the highest return rate (17.23%) and Black Friday the highest refunds per day (€2,993).</li>
+<li>Costs took 81.03% of net sales, down 5.66 points from 86.69%. Net COGS led at €309,169, or 87.43% of total cost. On Black Friday costs equalled 101.75% of net sales and on Cyber Monday 99.39%.</li>
+<li>By discount band, margin peaks at 37% for discounts of 1 to 9%, and turns negative at 20 to 29% (-7%) and 40% and above (-4%).</li>
+<li>Of 64 product and campaign combinations, 17 are Protect, 7 Review, 15 Investigate and 25 have too little data. Six lose money, totalling −€53,561; Air Notebook and Pro Notebook in Black Friday and Cyber Monday account for four of them (−€51,993).</li>
+</ul>
+<div class="callout"><h3 class="mini">Business implications</h3><p>Gives management a place to start. The report separates campaigns and products that earn their keep from those that sell well but lose money, and it labels how strong the evidence is, so attention goes where it matters first. The findings are investigative, not causal: they point to what deserves a closer look, not to a proven cause.</p></div></div>
+<div class="d-right">
+<div class="panel"><div class="panel-h">
+<h3>Margin by campaign: undiscounted vs discounted</h3><span>2025/26 season, after campaign spend</span></div>
+<div class="tbl"><table class="cmp"><thead><tr>
+<th scope="col">Campaign</th>
+<th scope="col">Undiscounted</th>
+<th scope="col" class="hl">Discounted</th>
+</tr></thead><tbody>
+<tr>
+<th scope="row">Black Friday</th>
+<td>18.24%</td>
+<td class="hl">-3.67%</td>
+</tr>
+<tr>
+<th scope="row">Cyber Monday</th>
+<td>24.23%</td>
+<td class="hl">-1.48%</td>
+</tr>
+<tr>
+<th scope="row">New Year</th>
+<td>43.10%</td>
+<td class="hl">-2.64%</td>
+</tr>
+<tr>
+<th scope="row">Christmas</th>
+<td>23.42%</td>
+<td class="hl">29.94%</td>
+</tr>
+<tr>
+<th scope="row">No campaign</th>
+<td>33.46%</td>
+<td class="hl">34.64%</td>
+</tr>
+</tbody></table></div>
+<p class="panel-n">Discounted lines lose money in three of the four campaigns. Christmas is the exception.</p>
+</div>
+<div class="panel"><div class="panel-h">
+<h3>Contribution profit by product category</h3><span>€, 2025/26</span></div>
+<ul class="bars">
+<li class="first"><span class="b-l">Apparel</span><span class="b-t"><i style="--w:100.0%"></i></span><b>€32,458</b></li>
+<li><span class="b-l">Home &amp; Living</span><span class="b-t"><i style="--w:66.9%"></i></span><b>€21,717</b></li>
+<li><span class="b-l">Beauty</span><span class="b-t"><i style="--w:51.6%"></i></span><b>€16,747</b></li>
+<li><span class="b-l">Electronics</span><span class="b-t"><i style="--w:36.5%"></i></span><b>€11,833</b></li>
+</ul>
+<p class="panel-n">By customer segment, loyal members lead at €27,391. By region, Central Europe leads at €27,200.</p>
+</div>
+</div></div>
+<div class="explore"><div class="ex-l"><h3>How to explore the live report</h3><ol class="how">
+<li>Start on the Intro page, then use the top menu to move between Overview, Drivers and Recommendations.</li>
+<li>On Overview, pick 2023/24, 2024/25 or 2025/26 to change the whole page, and hover the waterfall to see what sits inside each step.</li>
+<li>On Drivers, switch between the Discounts, Returns and Cost views, and use the Per Day and Total buttons on the campaign table.</li>
+<li>On Recommendations, click any cell in the product and campaign grid to see the evidence behind its status.</li>
+</ol></div><div class="ex-r"><h3 class="mini">Report features</h3><ul class="chips" aria-label="Report features"><li>Power BI</li>
+<li>Gross-to-profit bridge</li>
+<li>Season and campaign filters</li>
+<li>Discounts, Returns and Cost views</li>
+<li>Protect, Review, Investigate status</li>
+<li>Investigative, not causal</li>
+</ul>
+<a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiYzViYmE5MWUtMzhlYi00MDdhLWE3Y2UtM2Q5ZTJmNWQ1OTJiIiwidCI6IjgwNzU3NTM5LTEzYWEtNDc3Zi04MTQxLTMzMzUxZmNhYjJiZCJ9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a>
+<p class="fine">Opens the interactive report in a new tab. Built on a sample dataset.</p>
+</div></div>
+</div></section>
+<section class="project rec alt" id="recruitment" aria-labelledby="recruitment-h">
+<div class="wrap">
+<header class="p-head"><div class="p-top">
+<p class="eyebrow"><span class="dot"></span>Project 2 <span class="sep">/</span> Talent acquisition · 4.05K hires analysed · 2024–2026</p></div>
 <h2 id="recruitment-h">Recruitment Channel Performance Analytics</h2>
 <p class="q"><span class="q-l">The business question</span>Which recruitment channels deliver suitable hires at a reasonable acquisition cost, and which keep providing value once retention and employee success are considered?</p>
 <div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiZWQ2ODAzMDktNjU5NS00NWJjLTk4MWYtY2IyMGQzYTk5MTlmIiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
@@ -424,16 +535,15 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 <li>What-if weight controls</li>
 <li>Insight agent</li>
 <li>Methodology page</li>
-<li>ZoomCharts drill-down</li>
 </ul>
 <a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiZWQ2ODAzMDktNjU5NS00NWJjLTk4MWYtY2IyMGQzYTk5MTlmIiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a>
-<p class="fine">Opens the interactive report in a new tab. Built for the Recruitment Channel Value data challenge on a sample dataset.</p>
+<p class="fine">Opens the interactive report in a new tab. Built on a sample dataset.</p>
 </div></div>
 </div></section>
-<section class="project sup alt" id="support" aria-labelledby="support-h">
+<section class="project sup" id="support" aria-labelledby="support-h">
 <div class="wrap">
 <header class="p-head"><div class="p-top">
-<p class="eyebrow"><span class="dot"></span>Project 2 <span class="sep">/</span> Customer support · 12,000 tickets · 2025–2026</p></div>
+<p class="eyebrow"><span class="dot"></span>Project 3 <span class="sep">/</span> Customer support · 12,000 tickets · 2025–2026</p></div>
 <h2 id="support-h">AI Customer Support Analytics</h2>
 <p class="q"><span class="q-l">The business question</span>How can support leaders see where AI delivers the most operational value, when a human is needed, and how routing decisions change the customer experience?</p>
 <div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiY2Y2NGZhMzgtZDBkNy00ZWNlLWE0NzgtMTNmZTUxMzkzMDk2IiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
@@ -551,13 +661,13 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 <li>Insight agent</li>
 </ul>
 <a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiY2Y2NGZhMzgtZDBkNy00ZWNlLWE0NzgtMTNmZTUxMzkzMDk2IiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a>
-<p class="fine">Opens the interactive report in a new tab. Built for a data challenge on a sample dataset.</p>
+<p class="fine">Opens the interactive report in a new tab. Built on a sample dataset.</p>
 </div></div>
 </div></section>
-<section class="project sun" id="sunrise" aria-labelledby="sunrise-h">
+<section class="project sun alt" id="sunrise" aria-labelledby="sunrise-h">
 <div class="wrap">
 <header class="p-head"><div class="p-top">
-<p class="eyebrow"><span class="dot"></span>Project 3 <span class="sep">/</span> UK retail · 60 stores · 2023–2024</p></div>
+<p class="eyebrow"><span class="dot"></span>Project 4 <span class="sep">/</span> UK retail · 60 stores · 2023–2024</p></div>
 <h2 id="sunrise-h">Sunrise Coffee Chain Analytics</h2>
 <p class="q"><span class="q-l">The business question</span>Where should a 60-store UK coffee chain prioritise expansion investment, and does its loyalty programme earn enough to justify continued investment?</p>
 <div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiYjNiNDlhOGUtZTZjNS00NTcwLTllODEtNjY1MDEwOTU1MjU3IiwidCI6IjgwNzU3NTM5LTEzYWEtNDc3Zi04MTQxLTMzMzUxZmNhYjJiZCJ9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
@@ -627,7 +737,7 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 <li>Composite regional scoring</li>
 </ul>
 <a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiYjNiNDlhOGUtZTZjNS00NTcwLTllODEtNjY1MDEwOTU1MjU3IiwidCI6IjgwNzU3NTM5LTEzYWEtNDc3Zi04MTQxLTMzMzUxZmNhYjJiZCJ9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a>
-<p class="fine">Opens the interactive report in a new tab. Built for a data analytics challenge on a sample dataset.</p>
+<p class="fine">Opens the interactive report in a new tab. Built on a sample dataset.</p>
 </div></div>
 </div></section>
 
@@ -639,7 +749,7 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
     <div><h3>Design for first-time users</h3><p>Clear KPI cards, switchable metrics, guided tours, methodology pages and an insight agent, so a new viewer is productive in a minute.</p></div>
   </div>
   <ul class="tools" aria-label="Toolkit">
-    <li>Power BI</li><li>DAX</li><li>Data modelling</li><li>ZoomCharts</li><li>HTML and CSS in DAX</li><li>What-if parameters</li><li>Custom visuals</li><li>Dashboard UX design</li>
+    <li>Power BI</li><li>DAX</li><li>Data modelling</li><li>HTML and CSS in DAX</li><li>What-if parameters</li><li>Custom visuals</li><li>Dashboard UX design</li>
   </ul>
 </div></section>
 
@@ -653,7 +763,7 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
   </div>
 </div></section>
 </main>
-<footer><div class="wrap">Brian Sule · Each report was built for a data challenge on a sample dataset. Figures come from each report's own data.</div></footer>
+<footer><div class="wrap">Brian Sule · Each report was built on a sample dataset. Figures come from each report's own data.</div></footer>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
   <div class="lb-top"><span id="lb-t"></span><button type="button" id="lb-p">← Prev</button><button type="button" id="lb-n">Next →</button><button type="button" id="lb-x">Close</button></div>
