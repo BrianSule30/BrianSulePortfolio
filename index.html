@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Portfolio of Ochigbo Brian Sule, Business Intelligence Analyst and Power BI Developer: four Power BI reports on holiday profitability, recruitment, AI customer support and retail expansion.">
+<meta name="description" content="Portfolio of Ochigbo Brian Sule, Business Intelligence Analyst and Power BI Developer: five Power BI reports on sales performance, holiday profitability, recruitment, AI customer support and retail expansion.">
 <meta property="og:title" content="Brian Sule Portfolio">
-<meta property="og:description" content="Portfolio of Ochigbo Brian Sule, Business Intelligence Analyst and Power BI Developer: four Power BI reports on holiday profitability, recruitment, AI customer support and retail expansion.">
+<meta property="og:description" content="Portfolio of Ochigbo Brian Sule, Business Intelligence Analyst and Power BI Developer: five Power BI reports on sales performance, holiday profitability, recruitment, AI customer support and retail expansion.">
 <meta property="og:type" content="website">
 <style>[hidden]{display:none!important}img{max-width:100%}body{margin:0}</style>
 <title>Brian Sule Portfolio</title>
@@ -17,7 +17,7 @@
 :root{
   --bg:#F3F4F1; --surface:#FFFFFF; --surface-2:#EAECE7; --line:#D9DCD4;
   --fg:#12161C; --mute:#566170; --accent:#F2C811; --accent-ink:#7A5B00; --on-accent:#12161C;
-  --c-sun:#8B5E3C; --c-sup:#0B4FA3; --c-rec:#2459FD; --c-pro:#1E7F55;
+  --c-sun:#8B5E3C; --c-sup:#0B4FA3; --c-rec:#2459FD; --c-pro:#1E7F55; --c-sal:#5B63F0;
   --shadow:0 1px 2px rgba(18,22,28,.06),0 12px 32px -16px rgba(18,22,28,.22);
   --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
   --f-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
@@ -26,12 +26,12 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0E1217; --surface:#161B22; --surface-2:#1D242D; --line:#27303B;
   --fg:#E9ECEF; --mute:#9BA6B3; --accent:#F2C811; --accent-ink:#F2C811; --on-accent:#12161C;
-  --c-sun:#CE9A6C; --c-sup:#6AAEF5; --c-rec:#86A3FF; --c-pro:#5FCB98;
+  --c-sun:#CE9A6C; --c-sup:#6AAEF5; --c-rec:#86A3FF; --c-pro:#5FCB98; --c-sal:#9AA0FF;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -18px rgba(0,0,0,.7); color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0E1217; --surface:#161B22; --surface-2:#1D242D; --line:#27303B;
   --fg:#E9ECEF; --mute:#9BA6B3; --accent:#F2C811; --accent-ink:#F2C811; --on-accent:#12161C;
-  --c-sun:#CE9A6C; --c-sup:#6AAEF5; --c-rec:#86A3FF; --c-pro:#5FCB98;
+  --c-sun:#CE9A6C; --c-sup:#6AAEF5; --c-rec:#86A3FF; --c-pro:#5FCB98; --c-sal:#9AA0FF;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -18px rgba(0,0,0,.7); color-scheme:dark}
 
 *{box-sizing:border-box}
@@ -100,7 +100,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* overview cards */
 .glance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
 .g-card{--pa:var(--c-rec);display:flex;flex-direction:column;gap:10px;min-width:0;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.g-card.sup{--pa:var(--c-sup)} .g-card.sun{--pa:var(--c-sun)} .g-card.pro{--pa:var(--c-pro)}
+.g-card.sup{--pa:var(--c-sup)} .g-card.sun{--pa:var(--c-sun)} .g-card.pro{--pa:var(--c-pro)} .g-card.sal{--pa:var(--c-sal)} .g-card:last-child:nth-child(odd){grid-column:1/-1}
 .g-card:hover{transform:translateY(-4px);border-color:var(--pa);box-shadow:var(--shadow)}
 .g-k{font:500 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--pa);display:flex;align-items:center;gap:8px}
 .g-k::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pa)}
@@ -111,7 +111,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* project case studies */
 .project{--pa:var(--c-rec);padding-block:clamp(44px,6vw,76px);border-top:1px solid var(--line)}
-.project.pro{--pa:var(--c-pro)} .project.rec{--pa:var(--c-rec)} .project.sup{--pa:var(--c-sup)} .project.sun{--pa:var(--c-sun)}
+.project.sal{--pa:var(--c-sal)} .project.pro{--pa:var(--c-pro)} .project.rec{--pa:var(--c-rec)} .project.sup{--pa:var(--c-sup)} .project.sun{--pa:var(--c-sun)}
 .project.alt{background:var(--surface-2);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px))) calc(-1*max(16px,env(safe-area-inset-right,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
 .p-top{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px}
 .eyebrow{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;align-items:center;gap:8px;letter-spacing:.02em}
@@ -273,6 +273,7 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
   <a class="brand" href="#top" aria-label="Brian Sule, back to top"><i></i><span>Brian Sule</span></a>
   <nav class="nav" aria-label="Sections">
     <a href="#work" data-s="work">Work</a>
+    <a href="#sales" data-s="sales">Sales</a>
     <a href="#profitability" data-s="profitability">Profitability</a>
     <a href="#recruitment" data-s="recruitment">Recruitment</a>
     <a href="#support" data-s="support">AI Support</a>
@@ -287,20 +288,20 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
     <p class="kicker">Business Intelligence Analyst</p>
     <h1>Business data, turned into <em>decisions.</em></h1>
     <p class="role">Ochigbo Brian Sule · Business Intelligence Analyst and Power BI Developer</p>
-    <p class="lead">I build Power BI reports that answer the questions leaders actually ask: what is happening, where it comes from, and what to do next. Below are four reports. Each one shows the business question, how it was built, the findings and how to open the live version.</p>
+    <p class="lead">I build Power BI reports that answer the questions leaders actually ask: what is happening, where it comes from, and what to do next. Below are five reports. Each one shows the business question, how it was built, the findings and how to open the live version.</p>
     <div class="cta">
-      <a class="btn primary" href="#work">See the four reports <span aria-hidden="true">↓</span></a>
+      <a class="btn primary" href="#work">See the five reports <span aria-hidden="true">↓</span></a>
       <a class="btn" href="#contact">Get in touch</a>
     </div>
     <div class="stats">
-      <div><b data-count="4">4</b><span>end-to-end reports</span></div>
-      <div><b data-count="17">17</b><span>report pages shown</span></div>
-      <div><b data-count="4">4</b><span>business areas</span></div>
+      <div><b data-count="5">5</b><span>end-to-end reports</span></div>
+      <div><b data-count="23">23</b><span>report pages shown</span></div>
+      <div><b data-count="5">5</b><span>business areas</span></div>
     </div>
   </div>
   <aside class="spine" aria-label="How every report is built">
     <h2>The spine of every report</h2>
-    <p class="sub">Same path, four different businesses</p>
+    <p class="sub">Same path, five different businesses</p>
     <ol id="spine">
       <li class="on"><span class="n">1</span><div><b>Performance</b><span>Establish where the business stands, against last year and against target.</span></div></li>
       <li><span class="n">2</span><div><b>Drivers</b><span>Find which channels, routes, regions or segments sit behind the result.</span></div></li>
@@ -312,8 +313,9 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 
 <div id="work"></div>
 <section class="sec" style="padding-bottom:clamp(28px,4vw,44px)"><div class="wrap">
-  <div class="sec-h"><h2>Four reports, newest first</h2><p>Each one starts from a business question and ends with a recommendation. Open a case to see the pages, the findings and how to use the live report.</p></div>
+  <div class="sec-h"><h2>Five reports, newest first</h2><p>Each one starts from a business question and ends with a recommendation. Open a case to see the pages, the findings and how to use the live report.</p></div>
   <div class="glance">
+<a class="g-card sal" href="#sales"><span class="g-k">Sales performance</span><b class="g-t">Sales Performance Analysis</b><span class="g-q">How is sales performance tracking against target, and where should leaders act first?</span><span class="g-r">Net sales reached 99.19% of target, but leads (89.24%) and viewings (85.22%) fell short, and all 26 reps are below target on leads.</span><span class="g-go">Read the case <span aria-hidden="true">→</span></span></a>
 <a class="g-card pro" href="#profitability"><span class="g-k">Retail profitability</span><b class="g-t">Holiday Profitability Health and the effect of Discount, Returns and Cost</b><span class="g-q">Did the holiday season make money, or just make noise?</span><span class="g-r">Profit rose 47.23% to €82,756, but Black Friday lost €464 a day and 22 of 64 product and campaign pairs need attention.</span><span class="g-go">Read the case <span aria-hidden="true">→</span></span></a>
 <a class="g-card rec" href="#recruitment"><span class="g-k">Talent acquisition</span><b class="g-t">Recruitment Channel Performance Analytics</b><span class="g-q">Which hiring channels give the best hires for the money?</span><span class="g-r">Employee referrals lead with 98/100 and beat the average on all six KPIs.</span><span class="g-go">Read the case <span aria-hidden="true">→</span></span></a>
 <a class="g-card sup" href="#support"><span class="g-k">Customer support</span><b class="g-t">AI Customer Support Analytics</b><span class="g-q">Where does AI resolve tickets best, and when should a human step in?</span><span class="g-r">AI-only handling resolves 96.31% of account lockouts first time at €1.11 a ticket.</span><span class="g-go">Read the case <span aria-hidden="true">→</span></span></a>
@@ -321,10 +323,123 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 </div>
 </div></section>
 
-<section class="project pro" id="profitability" aria-labelledby="profitability-h">
+<section class="project sal" id="sales" aria-labelledby="sales-h">
 <div class="wrap">
 <header class="p-head"><div class="p-top">
-<p class="eyebrow"><span class="dot"></span>Project 1 <span class="sep">/</span> Retail profitability · three holiday seasons, 2023/24 to 2025/26</p><span class="new">Most recent</span></div>
+<p class="eyebrow"><span class="dot"></span>Project 1 <span class="sep">/</span> Sales performance · 3 organisations, 26 sales reps · January 2024 to December 2026</p><span class="new">Most recent</span></div>
+<h2 id="sales-h">Sales Performance Analysis</h2>
+<p class="q"><span class="q-l">The business question</span>How is sales performance tracking against target for net sales, leads and viewings, what is driving the result, and which sales reps should leadership focus on first?</p>
+<div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiODRjZmUwMjMtMWVjYy00YzIxLTk1YzgtYWYyN2YyN2QyOWNmIiwidCI6IjgwNzU3NTM5LTEzYWEtNDc3Zi04MTQxLTMzMzUxZmNhYjJiZCJ9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
+</header>
+<div class="p-grid"><div class="p-copy">
+<h3 class="mini">About the report</h3>
+<p class="brief">A Power BI report that measures net sales, leads and viewings against target, then explains the result. It starts at organisation, sales rep, location, year and month level, moves to the drivers behind performance and a full analysis of the lead pipeline, quantifies how discounts and costs convert gross sales into contribution profit, and closes with a tailored action plan for every sales rep.</p>
+<h3 class="mini">What each page answers</h3><ol class="steps">
+<li><b>Overview</b><span>Where performance stands against target for net sales, leads and viewings, by month, organisation, sales rep and location</span></li>
+<li><b>Sales Rep</b><span>The drivers behind the result: lead volume against net sales, activity levels, pipeline momentum and property types sold</span></li>
+<li><b>Leads Analysis</b><span>Who the leads are, which campaigns and sources they come from, what they are worth, how they advance through stages and why leads are lost</span></li>
+<li><b>Finances</b><span>How profitable performance was, and how discounts and costs reduce gross sales to contribution profit</span></li>
+<li><b>Action</b><span>A prioritised sales rep action plan that shows where each rep should investigate to improve performance</span></li>
+</ol></div>
+<div class="viewer" data-viewer="sales">
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span class="url">Sales Performance Analysis</span></div>
+<button class="shot" type="button" aria-label="Enlarge screenshot"><img src="sal-1.webp" alt="Sales Performance Analysis report page: Home" width="1600" height="900" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">Click to enlarge</span></button></div>
+<p class="cap" aria-live="polite"><b>Home.</b> The landing page: the story of monthly net sales against target from January 2024 to December 2026, with the month furthest below target marked.</p>
+<div class="tabs" role="tablist" aria-label="Report pages">
+<button type="button" role="tab" aria-selected="true" data-img="sal-1.webp" data-label="Home" data-cap="The landing page: the story of monthly net sales against target from January 2024 to December 2026, with the month furthest below target marked." data-alt="Sales Performance Analysis report page: Home"><img src="sal-1.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Home</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="sal-2.webp" data-label="Overview" data-cap="Net sales, leads and viewings against target, a monthly comparison, performance by organisation and sales rep, and net sales by location." data-alt="Sales Performance Analysis report page: Overview"><img src="sal-2.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Overview</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="sal-3.webp" data-label="Sales Rep" data-cap="What drives sales performance: lead volume against net sales, pipeline momentum by stage, activity levels and property types sold." data-alt="Sales Performance Analysis report page: Sales Rep"><img src="sal-3.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Sales Rep</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="sal-4.webp" data-label="Leads Analysis" data-cap="Lead volume by prospect type and property interest, campaign and source quality, pipeline stages and the reasons leads were lost." data-alt="Sales Performance Analysis report page: Leads Analysis"><img src="sal-4.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Leads Analysis</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="sal-5.webp" data-label="Finances" data-cap="Contribution profit and margin, the monthly profit trend, a waterfall from gross sales to profit and profit by organisation, sales rep and property type." data-alt="Sales Performance Analysis report page: Finances"><img src="sal-5.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Finances</span></button>
+<button type="button" role="tab" aria-selected="false" data-img="sal-6.webp" data-label="Action Plan" data-cap="A ranked matrix of sales reps against net sales, leads and viewings targets, with the team-wide areas of concern." data-alt="Sales Performance Analysis report page: Action Plan"><img src="sal-6.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><span>Action Plan</span></button>
+</div></div></div>
+<div class="tiles">
+<div class="tile"><div class="num" data-to="367.83" data-dec="2" data-pre="₦" data-suf="bn">₦367.83bn</div><div class="lab">Net sales against target</div><div class="note">99.19% of the ₦370.83bn target</div></div>
+<div class="tile"><div class="num" data-to="89.24" data-dec="2" data-pre="" data-suf="%">89.24%</div><div class="lab">Leads against target</div><div class="note">4.88K of 5.46K target leads</div></div>
+<div class="tile"><div class="num" data-to="85.22" data-dec="2" data-pre="" data-suf="%">85.22%</div><div class="lab">Viewings against target</div><div class="note">5.99K of 7.02K target viewings</div></div>
+<div class="tile"><div class="num" data-to="36.96" data-dec="2" data-pre="" data-suf="%">36.96%</div><div class="lab">Lead conversion rate</div><div class="note">1.80K leads converted, 81 days on average to close</div></div>
+</div>
+<div class="detail"><div class="d-left"><h3 class="mini">Key findings</h3><ul class="finds">
+<li>Net sales reached ₦367.83bn, 99.19% of the ₦370.83bn target and 0.8 points short. Leads (89.24%) and viewings (85.22%) fell further behind, at 4.88K against 5.46K and 5.99K against 7.02K.</li>
+<li>Performance recovered through the year: January to April finished below target, and May to December met or exceeded it. Lagos (₦94.8bn) and Abuja (₦81.17bn) are the largest locations by net sales, ahead of Kano (₦35.42bn) and Enugu (₦26.91bn).</li>
+<li>The shortfall is team-wide rather than individual. All 26 sales reps are below target on leads, 25 are below on viewings and 15 are below on net sales.</li>
+<li>Lead volume is the strongest driver of sales: leads and net sales show a strong positive relationship (r = +0.78). Each converted lead takes about 12 activities, against 5 for a lead overall.</li>
+<li>The pipeline converts 36% of contacted leads. The largest losses come early: 1.19K leads do not advance from contact to viewing and 880 from viewing to proposal, while 95% of leads in negotiation reach a deal.</li>
+<li>Lead source quality varies widely. Corporate Outreach converts 40.60% of leads and delivers ₦99.37M of net sales per lead. Meta Ads brings the most leads (860) but the lowest value per lead (₦67.46M) and a 33.60% conversion rate.</li>
+<li>Leads are lost mainly because the property is unavailable (436) or a competitor was selected (420), followed by financing not secured (367), location unsuitable (349) and price mismatch (319).</li>
+<li>Profitability is strong: ₦383.36bn of gross sales became ₦351.69bn of contribution profit, a 95.61% margin on net sales. Discounts (₦15.53bn), commission (₦9.28bn) and lead acquisition (₦6.14bn) are the largest deductions, and Mixed-use is the most profitable property type at ₦114.91bn.</li>
+</ul>
+<div class="callout"><h3 class="mini">Business implications</h3><p>Leadership can protect a healthy margin while closing the volume gap. Net sales are close to target, so the priority is the top of the pipeline: more qualified leads, more viewings, and a stronger move from contact to viewing. Shifting effort toward the sources that deliver the most value per lead, and addressing property availability and financing as the main reasons leads are lost, gives each rep a concrete place to start.</p></div></div>
+<div class="d-right">
+<div class="panel"><div class="panel-h">
+<h3>Where the pipeline loses momentum</h3><span>Leads by stage, all years</span></div>
+<div class="tbl"><table class="cmp"><thead><tr>
+<th scope="col">Stage</th>
+<th scope="col">Leads</th>
+<th scope="col" class="hl">Share of contacted</th>
+</tr></thead><tbody>
+<tr>
+<th scope="row">Contacted</th>
+<td>4.23K</td>
+<td class="hl">100%</td>
+</tr>
+<tr>
+<th scope="row">Viewing</th>
+<td>3.04K</td>
+<td class="hl">72%</td>
+</tr>
+<tr>
+<th scope="row">Proposal</th>
+<td>2.16K</td>
+<td class="hl">51%</td>
+</tr>
+<tr>
+<th scope="row">Negotiation</th>
+<td>1.61K</td>
+<td class="hl">38%</td>
+</tr>
+<tr>
+<th scope="row">Deal</th>
+<td>1.54K</td>
+<td class="hl">36%</td>
+</tr>
+</tbody></table></div>
+<p class="panel-n">Of leads in negotiation, 95% close. The largest drop-offs come before the proposal stage.</p>
+</div>
+<div class="panel"><div class="panel-h">
+<h3>Net sales per lead by campaign</h3><span>₦ million</span></div>
+<ul class="bars">
+<li class="first"><span class="b-l">Corporate Outreach</span><span class="b-t"><i style="--w:99.4%"></i></span><b>₦99.37M</b></li>
+<li><span class="b-l">Google Search</span><span class="b-t"><i style="--w:74.0%"></i></span><b>₦73.97M</b></li>
+<li><span class="b-l">Organic</span><span class="b-t"><i style="--w:72.4%"></i></span><b>₦72.39M</b></li>
+<li><span class="b-l">Open House</span><span class="b-t"><i style="--w:71.7%"></i></span><b>₦71.70M</b></li>
+<li><span class="b-l">Referral Drive</span><span class="b-t"><i style="--w:70.8%"></i></span><b>₦70.82M</b></li>
+<li><span class="b-l">Meta Ads</span><span class="b-t"><i style="--w:67.5%"></i></span><b>₦67.46M</b></li>
+</ul>
+<p class="panel-n">Corporate Outreach leads on value per lead and conversion; Meta Ads leads on volume.</p>
+</div>
+</div></div>
+<div class="explore"><div class="ex-l"><h3>How to explore the live report</h3><ol class="how">
+<li>Start on the Home page, then use the top menu to move between Overview, Sales Rep, Leads Analysis, Finances and Action.</li>
+<li>Use the 2024, 2025 and 2026 buttons to filter the whole report, and click an organisation, sales rep, month or map location on the Overview to cross-filter the page.</li>
+<li>On Sales Rep, change the driver and outcome metrics on the scatter plot to test what influences net sales.</li>
+<li>On Action, select a sales rep in the matrix to see the drivers and recommended action plan for that rep.</li>
+</ol></div><div class="ex-r"><h3 class="mini">Report features</h3><ul class="chips" aria-label="Report features"><li>Power BI</li>
+<li>Target against actual tracking</li>
+<li>Custom map visual</li>
+<li>Driver scatter with metric selectors</li>
+<li>Lead pipeline funnel</li>
+<li>Profit waterfall</li>
+<li>Sales rep action plan</li>
+</ul>
+<a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiODRjZmUwMjMtMWVjYy00YzIxLTk1YzgtYWYyN2YyN2QyOWNmIiwidCI6IjgwNzU3NTM5LTEzYWEtNDc3Zi04MTQxLTMzMzUxZmNhYjJiZCJ9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a>
+<p class="fine">Opens the interactive report in a new tab. Built on a sample dataset.</p>
+</div></div>
+</div></section>
+<section class="project pro alt" id="profitability" aria-labelledby="profitability-h">
+<div class="wrap">
+<header class="p-head"><div class="p-top">
+<p class="eyebrow"><span class="dot"></span>Project 2 <span class="sep">/</span> Retail profitability · three holiday seasons, 2023/24 to 2025/26</p></div>
 <h2 id="profitability-h">Holiday Profitability Health and the effect of Discount, Returns and Cost</h2>
 <p class="q"><span class="q-l">The business question</span>Did the holiday season actually make money, or just make noise? Where between gross sales and contribution profit does the money go, and where should management look first?</p>
 <div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiYzViYmE5MWUtMzhlYi00MDdhLWE3Y2UtM2Q5ZTJmNWQ1OTJiIiwidCI6IjgwNzU3NTM5LTEzYWEtNDc3Zi04MTQxLTMzMzUxZmNhYjJiZCJ9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
@@ -430,10 +545,10 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 <p class="fine">Opens the interactive report in a new tab. Built on a sample dataset.</p>
 </div></div>
 </div></section>
-<section class="project rec alt" id="recruitment" aria-labelledby="recruitment-h">
+<section class="project rec" id="recruitment" aria-labelledby="recruitment-h">
 <div class="wrap">
 <header class="p-head"><div class="p-top">
-<p class="eyebrow"><span class="dot"></span>Project 2 <span class="sep">/</span> Talent acquisition · 4.05K hires analysed · 2024–2026</p></div>
+<p class="eyebrow"><span class="dot"></span>Project 3 <span class="sep">/</span> Talent acquisition · 4.05K hires analysed · 2024–2026</p></div>
 <h2 id="recruitment-h">Recruitment Channel Performance Analytics</h2>
 <p class="q"><span class="q-l">The business question</span>Which recruitment channels deliver suitable hires at a reasonable acquisition cost, and which keep providing value once retention and employee success are considered?</p>
 <div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiZWQ2ODAzMDktNjU5NS00NWJjLTk4MWYtY2IyMGQzYTk5MTlmIiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
@@ -540,10 +655,10 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 <p class="fine">Opens the interactive report in a new tab. Built on a sample dataset.</p>
 </div></div>
 </div></section>
-<section class="project sup" id="support" aria-labelledby="support-h">
+<section class="project sup alt" id="support" aria-labelledby="support-h">
 <div class="wrap">
 <header class="p-head"><div class="p-top">
-<p class="eyebrow"><span class="dot"></span>Project 3 <span class="sep">/</span> Customer support · 12,000 tickets · 2025–2026</p></div>
+<p class="eyebrow"><span class="dot"></span>Project 4 <span class="sep">/</span> Customer support · 12,000 tickets · 2025–2026</p></div>
 <h2 id="support-h">AI Customer Support Analytics</h2>
 <p class="q"><span class="q-l">The business question</span>How can support leaders see where AI delivers the most operational value, when a human is needed, and how routing decisions change the customer experience?</p>
 <div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiY2Y2NGZhMzgtZDBkNy00ZWNlLWE0NzgtMTNmZTUxMzkzMDk2IiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
@@ -664,10 +779,10 @@ footer{padding-block:28px 40px;color:var(--mute);font:400 12px var(--f-mono);bor
 <p class="fine">Opens the interactive report in a new tab. Built on a sample dataset.</p>
 </div></div>
 </div></section>
-<section class="project sun alt" id="sunrise" aria-labelledby="sunrise-h">
+<section class="project sun" id="sunrise" aria-labelledby="sunrise-h">
 <div class="wrap">
 <header class="p-head"><div class="p-top">
-<p class="eyebrow"><span class="dot"></span>Project 4 <span class="sep">/</span> UK retail · 60 stores · 2023–2024</p></div>
+<p class="eyebrow"><span class="dot"></span>Project 5 <span class="sep">/</span> UK retail · 60 stores · 2023–2024</p></div>
 <h2 id="sunrise-h">Sunrise Coffee Chain Analytics</h2>
 <p class="q"><span class="q-l">The business question</span>Where should a 60-store UK coffee chain prioritise expansion investment, and does its loyalty programme earn enough to justify continued investment?</p>
 <div class="p-cta"><a class="btn primary" href="https://app.powerbi.com/view?r=eyJrIjoiYjNiNDlhOGUtZTZjNS00NTcwLTllODEtNjY1MDEwOTU1MjU3IiwidCI6IjgwNzU3NTM5LTEzYWEtNDc3Zi04MTQxLTMzMzUxZmNhYjJiZCJ9" target="_blank" rel="noopener">Open the live report <span aria-hidden="true">↗</span></a><span class="fine">Opens in a new tab. No sign-in needed.</span></div>
